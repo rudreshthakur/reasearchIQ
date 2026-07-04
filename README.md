@@ -82,7 +82,7 @@ researchiq/
 
 ## Author
 
-**Pranjal Gautam**
-- GitHub: [prgsr76-hash](https://github.com/prgsr76-hash)
+**rudresh **
+- GitHub: https://github.com/rudreshthakur/reasearchIQ
 - Developed as an independent, full-stack AI project to demonstrate expertise in RAG, vector databases, and modern web architectures.
 
